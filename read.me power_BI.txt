@@ -1,0 +1,57 @@
+# Retail Sales Analysis Dashboard — Power BI
+
+## Project Overview
+This project presents an interactive Retail Sales Analysis Dashboard developed using Microsoft Power BI. It analyses retail sales data to identify revenue trends, product performance, and regional sales patterns.
+
+## Tools & Technologies
+- Microsoft Power BI
+- DAX
+- Data Visualization
+- Data Analysis
+
+## Dashboard Pages
+
+### 1. Executive Overview
+- Total Revenue
+- Total Orders
+- Total Customers
+- Average Order Value
+- Monthly Revenue Trend
+- Revenue by Category
+- Revenue by Region
+- Year and Category filters
+
+### 2. Product Analysis
+- Revenue by Sub-Category
+- Top 10 Products by Revenue
+- Category and Year filters
+
+### 3. Regional Analysis
+- Revenue by State
+- Top 10 Cities by Revenue
+- Revenue Contribution by Region
+- Category and Year filters
+
+## Key Metrics
+- Total Revenue: $2,261,536.78
+- Total Orders: 4,922
+- Total Customers: 793
+- Average Order Value: $459.48
+
+## Dataset
+Retail Superstore sales dataset containing approximately 9,800 records and 18 columns.
+
+## Project Files
+- `Retail_Sales_Analytics_Dashboard.pbix` — Power BI dashboard
+- `screenshots/` — Dashboard page screenshots
+
+## Skills Demonstrated
+- Data Analysis
+- DAX Measures
+- KPI Development
+- Interactive Dashboard Design
+- Data Visualization
+- Business Intelligence
+
+## Author
+Aditya Pal
